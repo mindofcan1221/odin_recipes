@@ -1,0 +1,1 @@
+the project lists recipes in pages and it uses HTML to all contents.
